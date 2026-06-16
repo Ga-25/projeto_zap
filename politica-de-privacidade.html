@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Políticas de Privacidade | St Tecnologia</title>
+    <meta name="description" content="Políticas de privacidade da St Tecnologia. Proteção de dados, LGPD e transparência no tratamento das suas informações.">
+    
+    <!-- Font Awesome para ícones modernos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root{
+            --gold-1:#FFD700;
+            --gold-2:#FFA500;
+            --gold-3:#FF8C00;
+            --blue-1:#0f172a;
+            --blue-2:#1e293b;
+            --blue-3:#334155;
+            --blue-4:#1e3c72;
+            --blue-5:#2563eb;
+            --green:#22c55e;
+            --text:#e5e7eb;
+            --muted:#94a3b8;
+            --max:1200px;
+        }
+
+
+
+        *{box-sizing:border-box}
+        html,body{margin:0;padding:0}
+
+
+
+        body{
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+            color:var(--text);
+            background: linear-gradient(135deg, var(--blue-1) 0%, var(--blue-2) 25%, var(--blue-3) 50%, var(--blue-4) 75%, var(--blue-5) 100%);
+            background-size:400% 400%;
+            animation: gradientShift 15s ease infinite;
+            line-height: 1.7;
+        }
+
+
+
+        @keyframes gradientShift{
+            0%{background-position:0% 50%}
+            50%{background-position:100% 50%}
+            100%{background-position:0% 50%}
+        }
+
+
+
+        body::before{
+            content:"";
+            position:fixed;
+            inset:0;
+            z-index:-1;
+            pointer-events:none;
+            background-image: 
+                radial-gradient(circle at 25% 25%, rgba(255,215,0,.10) 0%, transparent 50%), 
+                radial-gradient(circle at 75% 75%, rgba(37,99,235,.10) 0%, transparent 50%);
+        }
+
+
+
+        .container{
+            width:min(var(--max), 92%); 
+            margin-inline:auto;
+        }
+
+
+
+        /* ========= HEADER ========= */
+        .header{
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 2px solid rgba(255,215,0,.3);
+            margin-bottom: 40px;
+        }
+
+
+
+        .logo-wrap{
+            position:relative;
+            width:80px;
+            height:80px;
+            margin:0 auto 20px;
+        }
+
+
+
+        .logo-wrap::before{
+            content:"";
+            position:absolute;
+            inset:-8px;
+            border-radius:50%;
+            background: conic-gradient(from 0deg, var(--gold-1), var(--gold-2), var(--gold-3), var(--gold-1));
+            opacity:0;
+            animation:logoGlow 3s ease-in-out infinite;
+        }
+
+
+
+        @keyframes logoGlow{
+            0%,100%{opacity:0;transform:scale(1)}
+            50%{opacity:.6;transform:scale(1.07)}
+        }
+
+
+
+        .logo{
+            width:100%;
+            height:100%;
+            border-radius:50%;
+            display:grid;
+            place-items:center;
+            background: linear-gradient(135deg, var(--gold-1) 0%, var(--gold-2) 50%, var(--gold-3) 100%);
+            box-shadow: 
+                0 15px 30px rgba(255,215,0,.25), 
+                0 8px 16px rgba(0, 0, 0, .25), 
+                inset 0 2px 8px rgba(255,255,255,.25);
+        }
+
+
+
+        .logo::after{
+            content:"▶";
+            font-weight:800;
+            font-size:32px;
+            color:var(--blue-4);
+            text-shadow:2px 2px 4px rgba(0,0,0,.35);
+        }
+
+
+
+        .page-title{
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin: 0 0 10px;
+            background:linear-gradient(135deg,var(--gold-1),var(--gold-2));
+            -webkit-background-clip:text;
+            background-clip:text;
+            color:transparent;
+            filter:drop-shadow(0 4px 12px rgba(255,215,0,.25));
+            font-weight: 800;
+        }
+
+
+
+        .page-subtitle{
+            color: var(--muted);
+            font-size: 1.1rem;
+            margin: 0;
+        }
+
+
+
+        .back-link{
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gold-1);
+            text-decoration: none;
+            font-weight: 600;
+            transition: .3s;
+            margin-bottom: 20px;
+        }
+
+
+
+        .back-link:hover{
+            color: var(--gold-2);
+            transform: translateX(-5px);
+        }
+
+
+
+        /* ========= CONTEÚDO ========= */
+        .content{
+            background: rgba(255,255,255,.08);
+            border: 1px solid rgba(255,215,0,.2);
+            border-radius: 25px;
+            padding: 40px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,.15);
+        }
+
+
+
+        .content h2{
+            color: var(--gold-1);
+            font-size: 1.5rem;
+            margin: 30px 0 15px 0;
+            padding-bottom: 8px;
+            border-bottom: 2px solid rgba(255,215,0,.3);
+            font-weight: 700;
+        }
+
+
+
+        .content h2:first-child{
+            margin-top: 0;
+        }
+
+
+
+        .content h3{
+            color: var(--gold-2);
+            font-size: 1.2rem;
+            margin: 25px 0 12px 0;
+            font-weight: 600;
+        }
+
+
+
+        .content p{
+            margin: 0 0 15px 0;
+            color: var(--text);
+        }
+
+
+
+        .content ul{
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+
+
+
+        .content li{
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+
+
+
+        .highlight-box{
+            background: rgba(34,197,94,.15);
+            border: 1px solid rgba(34,197,94,.3);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+
+
+        .company-info{
+            background: rgba(255,215,0,.1);
+            border: 1px solid rgba(255,215,0,.3);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+
+
+        .company-info strong{
+            color: var(--gold-1);
+        }
+
+
+
+        .update-info{
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,215,0,.2);
+            color: var(--muted);
+            font-style: italic;
+        }
+
+
+
+        .contact-section{
+            background: rgba(37,99,235,.1);
+            border: 1px solid rgba(37,99,235,.3);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+
+
+        .whatsapp-btn{
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(45deg, #25D366, #128C7E, #075E54);
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: .3s;
+            margin-top: 15px;
+        }
+
+
+
+        .whatsapp-btn:hover{
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(37,211,102,.4);
+        }
+
+
+
+        /* ========= FOOTER ========= */
+        .footer{
+            background: rgba(15,23,42,.95);
+            border-top: 1px solid rgba(255,215,0,.2);
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+
+
+        .footer p{
+            margin: 5px 0;
+            color: var(--muted);
+        }
+
+
+
+        /* ========= MOBILE ========= */
+        @media (max-width: 768px){
+            .content{
+                padding: 25px;
+            }
+            
+            .header{
+                padding: 30px 0;
+            }
+            
+            .page-title{
+                font-size: 1.8rem;
+            }
+        }
+
+
+
+        /* ========= ANIMAÇÕES ========= */
+        .fade-in{
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+
+
+        @keyframes fadeIn{
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+
+
+        .content{
+            animation-delay: 0.2s;
+        }
+    </style>
+</head>
+
+
+
+<body>
+    <!-- ========= HEADER ========= -->
+    <header class="header container fade-in">
+        <a href="index.html" class="back-link">
+            <i class="fas fa-arrow-left"></i> Voltar ao Site
+        </a>
+        
+        <div class="logo-wrap">
+            <div class="logo"></div>
+        </div>
+        
+        <h1 class="page-title">Políticas de Privacidade</h1>
+        <p class="page-subtitle">St Tecnologia</p>
+    </header>
+
+
+
+    <!-- ========= CONTEÚDO PRINCIPAL ========= -->
+   <main class="container">
+  <div class="content fade-in">
+
+    <div class="company-info">
+      <p><strong>Empresa:</strong> St Tecnologia</p>
+      <p><strong>CNPJ:</strong> 64.457.644/0001-96</p>
+      <p><strong>Endereço:</strong>  R ELPIDIO NUNES DA MATA – Barreiras – BA</p>
+      <p><strong>WhatsApp:</strong> (77) 99977-9797</p>
+    </div>
+
+    <h2>1. Sobre esta Política</h2>
+    <p>
+      A St Tecnologia respeita a sua privacidade e está comprometida com a
+      proteção dos dados pessoais de seus usuários, em conformidade com a Lei
+      Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).
+    </p>
+
+    <h2>2. Coleta de Dados</h2>
+    <p>Coletamos apenas as informações necessárias para atendimento e prestação dos nossos serviços, como:</p>
+    <ul>
+      <li>Nome</li>
+      <li>Telefone e/ou WhatsApp</li>
+      <li>Informações fornecidas voluntariamente pelo usuário</li>
+    </ul>
+
+    <h2>3. Uso das Informações</h2>
+    <p>Os dados coletados são utilizados exclusivamente para:</p>
+    <ul>
+      <li>Atendimento ao cliente</li>
+      <li>Prestação e suporte dos serviços contratados</li>
+      <li>Comunicação sobre nossos serviços</li>
+      <li>Cumprimento de obrigações legais</li>
+    </ul>
+
+    <h2>4. Compartilhamento de Dados</h2>
+    <p>
+      A Barreto Tecnologias <strong>não vende nem compartilha</strong> dados pessoais
+      com terceiros, exceto quando necessário para cumprimento legal ou execução
+      dos serviços.
+    </p>
+
+    <h2>5. Direitos do Usuário</h2>
+    <p>
+      Você pode solicitar a qualquer momento o acesso, correção ou exclusão de
+      seus dados pessoais, entrando em contato pelos nossos canais oficiais.
+    </p>
+
+    <h2>6. Contato</h2>
+    <p>
+      Em caso de dúvidas sobre esta Política de Privacidade, entre em contato
+      conosco:
+    </p>
+
+    <a href="https://wa.me/" class="whatsapp-btn">
+      <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+    </a>
+
+    <div class="update-info">
+      <p><strong>Última atualização:</strong> <span id="lastUpdate"></span></p>
+    </div>
+
+  </div>
+</main>
+
+
+    <!-- ========= FOOTER ========= -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> St Tecnologia. Todos os direitos reservados.</p>
+            <p>CNPJ:  64.457.644/0001-96 | Barreiras - BA</p>
+            <p><a href="index.html" style="color: var(--gold-1); text-decoration: none;">Voltar ao Site Principal</a></p>
+        </div>
+    </footer>
+
+
+
+    <script>
+        // Atualizar data automaticamente
+        document.addEventListener('DOMContentLoaded', function() {
+            // Data atual
+            const today = new Date();
+            const formattedDate = today.toLocaleDateString('pt-BR', {
+                day: '2-digit',
+                month: '2-digit',
+                year: 'numeric'
+            });
+            
+            // Ano atual
+            const currentYear = today.getFullYear();
+            
+            // Atualizar elementos
+            const lastUpdateElement = document.getElementById('lastUpdate');
+            const yearElement = document.getElementById('year');
+            
+            if(lastUpdateElement) {
+                lastUpdateElement.textContent = formattedDate;
+            }
+            
+            if(yearElement) {
+                yearElement.textContent = currentYear;
+            }
+        });
+    </script>
+</body>
+</html>
